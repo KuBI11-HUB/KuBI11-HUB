@@ -1,33 +1,27 @@
-# Hi, I'm Your Name
+# Hi, I'm Cobe Osorio
 
-Junior developer — building web apps in TypeScript, looking for my first full-time role
-
-Manchester · Open to relocation
+IT Student & Web/App Developer — building full-stack web apps in PHP & JavaScript, and expanding into mobile apps with Dart
 
 ## About
 
-I came to development from a different field and spent the last year building things rather than collecting courses. I am comfortable with TypeScript, React and a Postgres database behind them, and I am currently getting better at testing, because that is the gap I can feel. I read code more carefully than most people expect, and I ask questions early.
+I focus on building functional, explainable systems from the ground up rather than just collecting tutorials. I am comfortable developing full-stack web applications with **PHP**, **JavaScript**, and **MySQL**, and I am currently diving into **Dart** to bring those backend skills into cross-platform mobile development. I care about clean database design, writing code I can defend line by line, and refining interfaces until they feel right.
 
 ## Currently working on
 
-- Adding tests to **bookmarks-api** until I can refactor it without being nervous
-- Working through a systems design book and rebuilding one exercise per week
-- First open-source pull requests: small documentation and bug fixes
+- Maintaining and refining **GRANTED**, a rule-based scholarship compliance and renewal web portal
+- Expanding into mobile app development with **Dart** after building a solid web backend foundation
+- Practicing networking, database normalization, and system architecture through hands-on builds
 
 ## Featured projects
 
-- [**bookmarks-api**](https://github.com/your-username/bookmarks-api) — REST API with auth and tagging. Where I learned migrations, and why I now write tests first
-- [**recipe-planner**](https://github.com/your-username/recipe-planner) — Full app with a React frontend and Postgres. Deployed, used weekly by my family
-- [**advent-of-code**](https://github.com/your-username/advent-of-code) — Solutions with notes on what each one taught me — mostly about reading the question properly
+- [**GRANTED**](https://github.com/KuBI11-HUB) — Rule-based scholarship compliance and renewal management portal built with PHP, MySQL, and automated email notifications
+- [**StudentSync**](https://github.com/KuBI11-HUB) — Student data management and synchronization system demonstrating relational CRUD and backend logic
+- [**Personal Portfolio**](https://github.com/KuBI11-HUB/PERSONAL-PORTFOLIO) — Responsive personal portfolio website featuring a custom theme and interactive sections
 
 ## Tech stack
 
-`TypeScript` · `JavaScript` · `React` · `Node.js` · `PostgreSQL` · `Git` · `Docker`
+`PHP` · `JavaScript` · `Dart` · `HTML5` · `CSS3` · `MySQL` · `Git`
 
 ## Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/your-profile) · [Email](mailto:you@example.com)
-
----
-
-<sub>[View my full profile on ShowProof →](https://showproof.io/@your-handle)</sub>
+[Facebook](https://www.facebook.com/cobe.osorio.1) · [Email](mailto:osoriocobe64@gmail.com)
