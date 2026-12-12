@@ -14,8 +14,7 @@ I focus on building functional, explainable systems from the ground up rather th
 
 ## Featured projects
 
-- [**GRANTED**](https://github.com/KuBI11-HUB) — Rule-based scholarship compliance and renewal management portal built with PHP, MySQL, and automated email notifications
-- [**StudentSync**](https://github.com/KuBI11-HUB) — Student data management and synchronization system demonstrating relational CRUD and backend logic
+- [**GRANTED**](https://grantedscholar.online/) — Rule-based scholarship compliance and renewal management portal built with PHP, MySQL, and automated email notifications
 - [**Personal Portfolio**](https://github.com/KuBI11-HUB/PERSONAL-PORTFOLIO) — Responsive personal portfolio website featuring a custom theme and interactive sections
 
 ## Tech stack
